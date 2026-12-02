@@ -7,9 +7,9 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
 ### En qué trabajo
 
 - **BIM + IA:** servidores MCP para Revit, Navisworks y Civil 3D. Un LLM lee el modelo, audita y saca metrados. El procesamiento pesado corre dentro del software; el LLM recibe solo el resultado.
-- **Robótica de captura:** teleoperación de cuadrúpedos (Unitree Go2) con LiDAR. SLAM con MOLA-LO. Entregables E57/LAZ.
+- **Robótica de captura:** teleoperación de cuadrúpedos (Unitree Go2) con LiDAR, SLAM con MOLA-LO y diseño/simulación de cuadrúpedo propio en MuJoCo. Entregables E57/LAZ.
 - **BIM como modelo del mundo:** IFC → mapa navegable para ROS2 Nav2. Cada celda del mapa enlaza a un GUID del modelo.
-- **Operación:** ERP propio y automatizaciones para la empresa.
+- **Operación:** ERP propio, sincronización de archivos y automatizaciones para la empresa.
 
 ### Contacto
 
@@ -42,6 +42,7 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
 
 ###### Algo
 
+![MuJoCo](https://img.shields.io/badge/MUJOCO-1E88E5.svg?&style=for-the-badge&logoColor=white)
 ![Civil 3D](https://img.shields.io/badge/CIVIL%203D-0696D7.svg?&style=for-the-badge&logoColor=white)
 ![LiDAR](https://img.shields.io/badge/LIDAR%20E57%2FLAZ-666666.svg?&style=for-the-badge&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WEBRTC-333333.svg?&style=for-the-badge&logo=webrtc&logoColor=white)
@@ -69,6 +70,12 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
   <td>—</td>
  </tr>
  <tr>
+  <td>VisVias</td><td>🟠</td><td>Web 3D · IFC · Three.js</td>
+  <td>Visor web 3D para infraestructura lineal (carreteras, túneles, viaductos). Lee IFC 4x3 Alignment y Fragments (<code>.frag</code>) en el navegador con That Open.</td>
+  <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
+  <td>—</td>
+ </tr>
+ <tr>
   <td>Civil 3D MCP</td><td>🟠</td><td>MCP · Python COM</td>
   <td>Conecta un LLM con Civil 3D por COM. Fork de Civil3D-mcp-python-COM.</td>
   <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
@@ -76,7 +83,7 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
  </tr>
  <tr>
   <td>ModVial</td><td>🟠</td><td>Plugin pyRevit</td>
-  <td>Modela en Revit 2025 elementos viales y alcantarillas con parámetros. En validación técnica.</td>
+  <td>Modela en Revit 2025 elementos viales, alcantarillas, muros y señalización con parámetros. En validación técnica.</td>
   <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
   <td>—</td>
  </tr>
@@ -98,6 +105,12 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
 
 <table>
  <tr><th>Nombre</th><th>Estado</th><th>Tipo</th><th>Qué hace</th><th>Enlace</th><th>⭐</th></tr>
+ <tr>
+  <td>RADS_Q & RADS Lab</td><td>🟠</td><td>MuJoCo 4 · CAD · Python</td>
+  <td>Cuadrúpedo propio de pata mixta con pie-rueda (v5.2-W, base openDog V3) y entorno de simulación interactiva en MuJoCo Studio 4.</td>
+  <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
+  <td>—</td>
+ </tr>
  <tr>
   <td>USUY-001</td><td>🟠</td><td>ROS2 · Docker · WebRTC</td>
   <td>Plataforma de teleoperación para Unitree Go2 con LiDAR. Video, telemetría y escaneo SLAM desde el navegador.</td>
@@ -129,8 +142,20 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
   <td><a href="https://github.com/mpomav/notitas"><img src="https://img.shields.io/github/stars/mpomav/notitas?style=social" alt="Stars" /></a></td>
  </tr>
  <tr>
+  <td>Buscador SEACE</td><td>🟢</td><td>FastAPI · Playwright · React</td>
+  <td>Indexador local de licitaciones de obra (OCDS + SQLite) que descarga y clasifica expedientes técnicos: planos DWG, metrados y presupuestos.</td>
+  <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
+  <td>—</td>
+ </tr>
+ <tr>
   <td>Kuber</td><td>🟢</td><td>ERP · PHP</td>
   <td>ERP/CRM de SCIO DC: cotizaciones, facturación, proyectos y planilla. Multiempresa.</td>
+  <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
+  <td>—</td>
+ </tr>
+ <tr>
+  <td>Synco</td><td>🟠</td><td>Python · Docker</td>
+  <td>Worker de sincronización automática entre Kuber ERP y NAS corporativo con verificación por hash y escritura atómica.</td>
   <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
   <td>—</td>
  </tr>
