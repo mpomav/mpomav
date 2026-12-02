@@ -113,7 +113,7 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
  </tr>
  <tr>
   <td>USUY-001</td><td>🟠</td><td>ROS2 · Docker · WebRTC</td>
-  <td>Plataforma de teleoperación para Unitree Go2 con LiDAR. Video, telemetría y escaneo SLAM desde el navegador.</td>
+  <td>Plataforma universal de teleoperación para Robots con LiDAR. Video, telemetría y escaneo SLAM desde el navegador.</td>
   <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
   <td>—</td>
  </tr>
@@ -161,7 +161,7 @@ CTO de [RADS by SCIO DC](https://rads.sciodc.com) y cofundador de [SCIO DC](http
  </tr>
  <tr>
   <td>ALGAS</td><td>🟢</td><td>PWA</td>
-  <td>Predicción de olas y mareas para surf. Usa datos de NOAA WaveWatch III.</td>
+  <td>Predicción de olas y mareas para surf. Usa datos de NOAA WaveWatch III y locales.</td>
   <td><img src="https://img.shields.io/badge/c%C3%B3digo-privado-666666?style=flat-square" alt="Privado" /></td>
   <td>—</td>
  </tr>
